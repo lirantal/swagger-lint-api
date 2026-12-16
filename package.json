@@ -79,7 +79,7 @@
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "^3.0.3",
     "markdownlint-cli": "0.50.0",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.0"
   },
   "jest": {
     "testEnvironment": "node",
